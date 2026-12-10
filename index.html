@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+  Kerb Digital landing page concept, prepared by Maya (mayakalen.com).
+  Not affiliated with Kerb Digital. All copy and figures come from kerbdigital.com.au.
+  The lead form is a placeholder: paste the CRM embed code inside #crm-form (see the comment there).
+-->
+<title>Real Estate Agent Websites Australia | $80/month, $0 Upfront | Kerb Digital</title>
+<meta name="description" content="Fast, phone-first websites for Australian real estate agents. Free written website audit within 24 hours, then $80 a month with $0 upfront. We move your site, domain and listings across.">
+<link rel="canonical" href="https://kerbdigital.com.au/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="Real estate agent websites that win the appraisal | Kerb Digital">
+<meta property="og:description" content="A free written audit of your website within 24 hours. New sites from $80 a month, $0 upfront.">
+<meta property="og:url" content="https://kerbdigital.com.au/">
+<meta property="og:image" content="https://kerbdigital.com.au/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B2F23">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=DM+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;500;600&display=swap">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://kerbdigital.com.au/#business",
+      "name": "Kerb Digital",
+      "url": "https://kerbdigital.com.au/",
+      "telephone": "+61485005120",
+      "email": "hello@kerbdigital.com.au",
+      "description": "Websites for Australian real estate agents, starting with a free website audit.",
+      "areaServed": {"@type": "Country", "name": "Australia"},
+      "knowsAbout": ["Real estate agent websites", "Local SEO", "Website migration"],
+      "makesOffer": {
+        "@type": "Offer",
+        "name": "Real estate agent website",
+        "description": "Website designed and built, hosting, security, backups, migration and small changes within 2 business days.",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "80",
+          "priceCurrency": "AUD",
+          "unitText": "MONTH"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Is the audit really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. No card and no obligation. Your report arrives within 24 hours, with the option to book a short call if you want to talk it through."}},
+        {"@type": "Question", "name": "What does a real estate agent website cost?", "acceptedAnswer": {"@type": "Answer", "text": "$80 a month with $0 upfront, in Australian dollars, for pilot agencies. That covers the site, hosting, security, backups and moving you across."}},
+        {"@type": "Question", "name": "Do I have to switch everything myself?", "acceptedAnswer": {"@type": "Answer", "text": "No. We move your domain, content and listings across for you, and set up redirects so you keep the Google traffic you have."}},
+        {"@type": "Question", "name": "Who owns the site?", "acceptedAnswer": {"@type": "Answer", "text": "You do. Your domain and your site are yours. If you ever move on, we hand them over."}},
+        {"@type": "Question", "name": "I am with a franchise group. Can I still use you?", "acceptedAnswer": {"@type": "Answer", "text": "Often, yes. Some franchise agreements require the group website, so we check that with you first, before anything is built."}}
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+:root{
+  --ink-deep:#0B2F23; --ink:#0F3A2C; --ink-2:#1A4A3A;
+  --lime:#D7F25E; --lime-soft:#E4F78A;
+  --mist:#E6E9E8; --paper:#F5F6F2; --white:#FFFFFF;
+  --amber:#E0A526; --red:#D9452B; --green:#2E8B57;
+  --text:#0F3A2C; --muted:#4D6B60;
+  --r:18px; --r-sm:12px;
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Schibsted Grotesk",system-ui,sans-serif;
+  --mono:"DM Mono",ui-monospace,monospace;
+  --wrap:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--text);background:var(--paper);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--lime);padding:8px 14px;border-radius:8px;z-index:99}
+.skip:focus{left:12px}
+.eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1,h2,h3{font-family:var(--display);line-height:1.05;letter-spacing:-.02em;font-weight:600}
+h2{font-size:clamp(32px,4.4vw,52px)}
+h3{font-size:22px;letter-spacing:-.01em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 16px/1 var(--body);padding:16px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-lime{background:var(--lime);color:var(--ink-deep)}
+.btn-lime:hover{background:var(--lime-soft)}
+.btn-ghost{background:transparent;color:var(--white);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}
+.btn-ink{background:var(--ink-deep);color:var(--white)}
+
+/* Header */
+header{position:sticky;top:0;z-index:40;background:rgba(11,47,35,.92);backdrop-filter:blur(10px);color:var(--white)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.logo{font-family:var(--display);font-weight:700;font-size:24px;letter-spacing:-.03em;text-decoration:none;display:flex;align-items:baseline;gap:6px}
+.logo span{font-family:var(--mono);font-weight:400;font-size:13px;color:var(--lime)}
+.nav ul{display:flex;gap:26px;list-style:none;font-size:15px}
+.nav ul a{text-decoration:none;opacity:.85}
+.nav ul a:hover{opacity:1}
+.nav-right{display:flex;align-items:center;gap:16px}
+.nav-tel{font-family:var(--mono);font-size:14px;text-decoration:none;opacity:.9}
+.nav .btn{padding:12px 18px;font-size:15px}
+
+/* Hero */
+.hero{background:radial-gradient(1200px 600px at 85% -10%,#1d5a45 0%,transparent 60%),var(--ink-deep);color:var(--white);padding:72px 0 88px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:1px;background:rgba(255,255,255,.08)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+.hero .eyebrow{color:var(--lime)}
+.hero h1{font-size:clamp(42px,6vw,76px);margin:18px 0 22px}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero-lede{font-size:20px;color:rgba(255,255,255,.82);max-width:560px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 32px;list-style:none}
+.chips li{font-family:var(--mono);font-size:14px;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12)}
+.chips li b{color:var(--lime);font-weight:500}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero-note{margin-top:22px;font-size:15px;color:rgba(255,255,255,.65)}
+.hero-note a{color:var(--lime)}
+
+/* Lead form card */
+.lead-card{background:var(--white);color:var(--text);border-radius:var(--r);padding:28px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
+.lead-card h2{font-size:28px;margin-bottom:6px}
+.lead-card p.sub{color:var(--muted);font-size:15px;margin-bottom:20px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;background:var(--mist);border-radius:999px;padding:4px;margin-bottom:18px}
+.tabs button{font:600 14px var(--body);border:0;background:transparent;border-radius:999px;padding:10px;cursor:pointer;color:var(--muted)}
+.tabs button[aria-selected="true"]{background:var(--white);color:var(--ink-deep);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.field{display:block;margin-bottom:12px}
+.field span{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+.field input{width:100%;font:16px var(--body);padding:14px 16px;border-radius:var(--r-sm);border:1.5px solid #cfd6d3;background:var(--paper);color:var(--text)}
+.field input:focus{outline:none;border-color:var(--ink);background:var(--white)}
+.lead-card .btn{width:100%;margin-top:6px}
+.fine{font-size:13px;color:var(--muted);margin-top:12px;text-align:center}
+.form-ok{display:none;background:#eef8d0;border-radius:var(--r-sm);padding:14px;font-size:14px;margin-top:12px}
+.embed-flag{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px dashed #b9c4c0;border-radius:8px;padding:6px 10px;margin-bottom:16px;display:inline-block}
+
+/* Proof strip */
+.strip{background:var(--ink);color:rgba(255,255,255,.8)}
+.strip ul{display:grid;grid-template-columns:repeat(4,1fr);list-style:none}
+.strip li{padding:22px 18px;font-size:15px;border-left:1px solid rgba(255,255,255,.08)}
+.strip li:first-child{border-left:0}
+.strip b{display:block;font-family:var(--display);font-size:22px;color:var(--white);font-weight:600}
+
+section{padding:96px 0}
+.head{max-width:720px;margin-bottom:48px}
+.head p{color:var(--muted);font-size:19px;margin-top:16px}
+
+/* Vendor checks */
+.checks{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.check{background:var(--white);border-radius:var(--r);padding:26px;border:1px solid #e1e5e3}
+.check .num{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.check h3{margin:14px 0 10px}
+.check p{color:var(--muted);font-size:15px}
+
+/* Audit preview */
+.audit{background:var(--white)}
+.audit-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center}
+.report{background:var(--paper);border-radius:var(--r);padding:28px;border:1px solid #e1e5e3}
+.report-top{display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:13px;color:var(--muted)}
+.tag{background:var(--mist);padding:4px 10px;border-radius:999px}
+.score{display:flex;align-items:baseline;gap:8px;margin:18px 0 20px}
+.score b{font-family:var(--display);font-size:72px;line-height:1;color:var(--ink-deep)}
+.score span{font-family:var(--mono);color:var(--muted)}
+.meter{height:8px;border-radius:99px;background:var(--mist);overflow:hidden;margin-bottom:22px}
+.meter i{display:block;height:100%;width:54%;background:linear-gradient(90deg,var(--amber),var(--lime))}
+.rows{list-style:none;border-top:1px solid #e1e5e3}
+.rows li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #e1e5e3;font-size:15px}
+.rows .bad{color:var(--red);font-family:var(--mono)}
+.rows .ok{color:var(--green);font-family:var(--mono)}
+.rows .mid{color:#9a6b07;font-family:var(--mono)}
+.fixes{margin-top:20px}
+.fixes h4{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;font-weight:500}
+.fixes ol{padding-left:20px;font-size:15px}
+.fixes li{margin:6px 0}
+.audit-copy ul{list-style:none;margin:28px 0 32px}
+.audit-copy li{padding:12px 0 12px 34px;position:relative;border-bottom:1px solid #e1e5e3}
+.audit-copy li::before{content:"";position:absolute;left:0;top:15px;width:20px;height:20px;border-radius:50%;background:var(--lime) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='%230B2F23' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+
+/* Work */
+.work-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px}
+.work{border-radius:var(--r);overflow:hidden;background:var(--white);border:1px solid #e1e5e3;display:flex;flex-direction:column}
+.work .shot{aspect-ratio:4/3;background:linear-gradient(160deg,var(--ink) 0%,var(--ink-2) 100%);position:relative;padding:18px}
+.work .shot .bar{height:10px;border-radius:6px;background:rgba(255,255,255,.15);margin-bottom:10px}
+.work .shot .bar.w60{width:60%}.work .shot .bar.w40{width:40%;background:var(--lime)}
+.work .shot .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}
+.work .shot .tiles i{aspect-ratio:1;border-radius:8px;background:rgba(255,255,255,.1)}
+.work .shot .pill{position:absolute;right:14px;bottom:14px;background:var(--lime);color:var(--ink-deep);font:500 12px var(--mono);padding:6px 10px;border-radius:999px}
+.work .body{padding:22px}
+.work .body p{color:var(--muted);font-size:15px;margin-top:8px}
+.work .label{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.work.live .shot{background:linear-gradient(160deg,#123f30,#0B2F23)}
+.disclaimer{font-size:13px;color:var(--muted);margin-top:18px;max-width:820px}
+
+/* Moving across */
+.move{background:var(--ink-deep);color:var(--white)}
+.move .head p{color:rgba(255,255,255,.7)}
+.move .eyebrow{color:var(--lime)}
+.move-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.move-item{border-top:2px solid var(--lime);padding-top:20px}
+.move-item .num{font-family:var(--mono);font-size:13px;color:var(--lime)}
+.move-item h3{margin:10px 0}
+.move-item p{color:rgba(255,255,255,.72);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:64px}
+.step{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:var(--r);padding:26px}
+.step .num{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--lime);color:var(--ink-deep);font:600 15px var(--mono)}
+.step h3{margin:16px 0 8px}
+.step p{color:rgba(255,255,255,.72);font-size:15px}
+
+/* Pricing */
+.price-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;align-items:stretch}
+.price-card{background:var(--ink-deep);color:var(--white);border-radius:var(--r);padding:36px;display:flex;flex-direction:column}
+.price-card .amount{font-family:var(--display);font-size:88px;line-height:1;font-weight:600;margin:16px 0 4px}
+.price-card .amount small{font-size:22px;font-weight:500;color:rgba(255,255,255,.7)}
+.price-card .zero{font-family:var(--mono);color:var(--lime);font-size:15px}
+.price-card p{color:rgba(255,255,255,.72);margin:18px 0 28px;font-size:15px}
+.price-card .btn{margin-top:auto}
+.incl{background:var(--white);border-radius:var(--r);border:1px solid #e1e5e3;padding:12px 28px}
+.incl h3{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:18px 0 6px}
+.incl ul{list-style:none}
+.incl li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid #eef0ef;font-size:15px}
+.incl li:last-child{border-bottom:0}
+.incl li span:last-child{font-family:var(--mono);font-size:13px;color:var(--muted);text-align:right;white-space:nowrap}
+.incl li span.yes{color:var(--green)}
+
+/* Cities */
+.cities{background:var(--white)}
+.city-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.city{display:flex;justify-content:space-between;align-items:center;padding:20px 22px;border-radius:var(--r-sm);background:var(--paper);border:1px solid #e1e5e3;text-decoration:none;font-weight:600;transition:border-color .15s}
+.city:hover{border-color:var(--ink)}
+.city span{font-family:var(--mono);font-weight:400;font-size:13px;color:var(--muted)}
+
+/* Team */
+.team-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.person{background:var(--white);border:1px solid #e1e5e3;border-radius:var(--r);padding:28px;display:flex;gap:20px;align-items:flex-start}
+.avatar{flex:0 0 64px;height:64px;border-radius:50%;background:var(--lime);display:grid;place-items:center;font:600 24px var(--display);color:var(--ink-deep)}
+.person .role{font-family:var(--mono);font-size:13px;color:var(--muted);margin:4px 0 10px}
+.person p{color:var(--muted);font-size:15px}
+
+/* FAQ */
+.faq-list{max-width:820px}
+.faq-list details{border-bottom:1px solid #dde2e0}
+.faq-list summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;font:600 19px var(--display);position:relative}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";position:absolute;right:4px;top:18px;font:400 26px var(--mono);color:var(--muted)}
+.faq-list details[open] summary::after{content:"–"}
+.faq-list details p{padding:0 0 22px;color:var(--muted);max-width:700px}
+
+/* Final CTA */
+.final{background:var(--lime);padding:88px 0}
+.final-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.final h2{color:var(--ink-deep)}
+.final p{font-size:19px;margin-top:16px;color:var(--ink)}
+.final .lead-card{box-shadow:0 20px 40px -20px rgba(11,47,35,.35)}
+
+footer{background:var(--ink-deep);color:rgba(255,255,255,.7);padding:56px 0 110px;font-size:15px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+footer h4{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--white);margin-bottom:14px}
+footer ul{list-style:none}
+footer li{margin:8px 0}
+footer a{text-decoration:none}
+footer a:hover{color:var(--lime)}
+.foot-base{display:flex;justify-content:space-between;margin-top:40px;padding-top:24px;border-top:1px solid rgba(255,255,255,.08);font-size:13px}
+
+/* Sticky mobile CTA */
+.mbar{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px;background:var(--ink-deep);padding:8px;border-radius:999px;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.mbar a{flex:1;padding:14px;font-size:15px}
+
+/* Concept notes */
+.notes-btn{position:fixed;right:18px;bottom:18px;z-index:60;font:500 13px var(--mono);background:var(--white);color:var(--ink-deep);border:1.5px solid var(--ink-deep);border-radius:999px;padding:10px 16px;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.15)}
+.notes{position:fixed;right:18px;bottom:68px;z-index:60;width:min(420px,calc(100vw - 36px));max-height:70vh;overflow:auto;background:var(--white);border-radius:var(--r);padding:24px;box-shadow:0 30px 60px rgba(0,0,0,.25);display:none;font-size:14px}
+.notes.open{display:block}
+.notes h3{font-size:20px;margin-bottom:6px}
+.notes .eyebrow{margin-bottom:14px;display:block}
+.notes ol{padding-left:18px}
+.notes li{margin:10px 0;color:var(--muted)}
+.notes li b{color:var(--ink-deep)}
+
+@media (max-width:960px){
+  .hero-grid,.audit-grid,.price-grid,.final-grid{grid-template-columns:1fr}
+  .checks,.move-grid,.city-grid{grid-template-columns:1fr 1fr}
+  .work-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .strip ul{grid-template-columns:1fr 1fr}
+  .strip li:nth-child(3){border-left:0}
+  .foot{grid-template-columns:1fr 1fr}
+  .nav ul{display:none}
+}
+@media (max-width:620px){
+  body{font-size:16px}
+  section{padding:72px 0}
+  .hero{padding:48px 0 64px}
+  .checks,.move-grid,.city-grid,.team-grid{grid-template-columns:1fr}
+  .nav-tel{display:none}
+  .mbar{display:flex}
+  .notes-btn{bottom:84px}
+  .notes{bottom:132px}
+  .person{flex-direction:column}
+  .price-card .amount{font-size:72px}
+  .foot-base{flex-direction:column;gap:8px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Kerb Digital home">kerb <span>digital</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#audit">The Audit</a></li>
+        <li><a href="#work">Our Work</a></li>
+        <li><a href="#price">Price</a></li>
+        <li><a href="#areas">Areas</a></li>
+        <li><a href="#faq">Questions</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <a class="nav-tel" href="tel:+61485005120">0485 005 120</a>
+      <a class="btn btn-lime" href="#get-audit">Free Audit</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO: keyword-led H1, brand line kept as the eyebrow, lead form above the fold -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Your website is your first appraisal</p>
+      <h1>Real estate agent websites that <em>win the appraisal.</em></h1>
+      <p class="hero-lede">Fast, phone-first websites for Australian agents, with every enquiry followed up. Start with a free written audit of the site you have now.</p>
+      <ul class="chips" aria-label="Key facts">
+        <li><b>$80</b> a month</li>
+        <li><b>$0</b> upfront</li>
+        <li>Audit in <b>24 hours</b></li>
+        <li>You own the site</li>
+      </ul>
+      <div class="hero-ctas">
+        <a class="btn btn-lime" href="#get-audit">Get My Free Audit</a>
+        <a class="btn btn-ghost" href="#work">See Our Work</a>
+      </div>
+      <p class="hero-note">Rather talk it through? Call Hamish on <a href="tel:+61485005120">0485 005 120</a>.</p>
+    </div>
+
+    <div class="lead-card" id="get-audit">
+      <span class="embed-flag">CRM form drops in here</span>
+      <h2>See how your site stacks up.</h2>
+      <p class="sub">Free written report within 24 hours. No card.</p>
+
+      <!-- ===================== CRM EMBED =====================
+           Paste the CRM embed code inside #crm-form and delete the
+           .demo-form block below. Keep the tabs if the CRM supports a
+           hidden "lead_type" field (audit / no-site), otherwise remove them.
+           ===================================================== -->
+      <div id="crm-form">
+        <div class="tabs" role="tablist" aria-label="I have">
+          <button type="button" role="tab" aria-selected="true" data-mode="site">I have a website</button>
+          <button type="button" role="tab" aria-selected="false" data-mode="new">I need a new one</button>
+        </div>
+        <form class="demo-form" novalidate>
+          <label class="field site-only"><span>Your website</span><input type="url" name="website" placeholder="youragency.com.au" autocomplete="url"></label>
+          <label class="field"><span>Your name</span><input type="text" name="name" placeholder="First name" autocomplete="given-name"></label>
+          <label class="field"><span>Mobile</span><input type="tel" name="mobile" placeholder="04xx xxx xxx" autocomplete="tel"></label>
+          <label class="field"><span>Email</span><input type="email" name="email" placeholder="you@agency.com.au" autocomplete="email"></label>
+          <button class="btn btn-ink" type="submit">Get My Free Audit</button>
+          <p class="fine">We reply by phone or email, whichever you prefer.</p>
+          <p class="form-ok" role="status">Demo only. The CRM embed replaces this form.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <ul class="wrap">
+    <li><b>24 hours</b>Written audit, plain English</li>
+    <li><b>2 business days</b>Small changes, done for you</li>
+    <li><b>$0 upfront</b>No build fee, no surprise invoices</li>
+    <li><b>One builder</b>Shane builds and looks after every site</li>
+  </ul>
+</div>
+
+<!-- PROBLEM: what vendors check, mapped to the audit -->
+<section>
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Before a vendor calls you</p>
+      <h2>They judge you online first.</h2>
+      <p>Open home, signboard, REA listing, a mate's referral. Then they search you on Google or ChatGPT. Here is what they check in the first few seconds.</p>
+    </div>
+    <div class="checks">
+      <article class="check"><p class="num">01</p><h3>Does it load on a phone?</h3><p>Most vendors look you up on their phone. A slow home page loses them before they see a single listing.</p></article>
+      <article class="check"><p class="num">02</p><h3>Can they book an appraisal?</h3><p>The appraisal button belongs on the first screen, not three taps deep in a menu.</p></article>
+      <article class="check"><p class="num">03</p><h3>Do you show up for your suburbs?</h3><p>Suburb pages, a sitemap and clean page titles help Google and AI search put you in front of local sellers.</p></article>
+      <article class="check"><p class="num">04</p><h3>Does anyone reply after hours?</h3><p>AI chat and SMS follow up answer enquiries at 9pm, so the next agent doesn't get there first.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- AUDIT PREVIEW -->
+<section class="audit" id="audit">
+  <div class="wrap audit-grid">
+    <div class="report" aria-label="Sample audit report">
+      <div class="report-top"><span>Website Audit · Example Realty</span><span class="tag">Sample</span></div>
+      <div class="score"><b>54</b><span>/ 100 Kerb Score</span></div>
+      <div class="meter" aria-hidden="true"><i></i></div>
+      <ul class="rows">
+        <li><span>Speed on a phone</span><span class="bad">6.8 sec</span></li>
+        <li><span>Mobile layout</span><span class="ok">OK</span></li>
+        <li><span>Found on Google</span><span class="bad">No sitemap</span></li>
+        <li><span>Taps to enquire</span><span class="mid">5 taps</span></li>
+        <li><span>Listings and trust</span><span class="ok">Good</span></li>
+      </ul>
+      <div class="fixes">
+        <h4>Your top 3 fixes</h4>
+        <ol>
+          <li>Put the appraisal button on the first screen</li>
+          <li>Reply to after-hours enquiries straight away</li>
+          <li>Cut the home page load time on phones</li>
+        </ol>
+      </div>
+    </div>
+    <div class="audit-copy">
+      <p class="eyebrow">The free audit</p>
+      <h2>A website audit written for agents, not developers.</h2>
+      <ul>
+        <li>We check your site the way a vendor does: on a phone and on Google.</li>
+        <li>Your Google reviews compared with the top 3 local agencies.</li>
+        <li>Your site tested side by side with the 2 nearest.</li>
+        <li>A score, your top three fixes and how you compare.</li>
+      </ul>
+      <a class="btn btn-ink" href="#get-audit">Get My Free Audit</a>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Our work</p>
+      <h2>What vendors could land on.</h2>
+      <p>Every build puts listings, sold results and the appraisal booking where vendors actually look.</p>
+    </div>
+    <div class="work-grid">
+      <article class="work live">
+        <div class="shot" aria-hidden="true"><div class="bar w60"></div><div class="bar"></div><div class="bar w40"></div><div class="tiles"><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="pill">Live site</span></div>
+        <div class="body"><p class="label">Independent agent</p><h3>Greg Watson, RealWay</h3><p>Our first live build. His listings, sold results and a direct line to book an appraisal.</p></div>
+      </article>
+      <article class="work">
+        <div class="shot" aria-hidden="true"><div class="bar w60"></div><div class="bar w40"></div><div class="tiles"><i></i><i></i><i></i></div><span class="pill">Concept</span></div>
+        <div class="body"><p class="label">Franchise office</p><h3>Suburb pages and booking</h3><p>Agent profiles up front, suburb pages and appraisal booking on every screen.</p></div>
+      </article>
+      <article class="work">
+        <div class="shot" aria-hidden="true"><div class="bar"></div><div class="bar w40"></div><div class="tiles"><i></i><i></i><i></i></div><span class="pill">Concept</span></div>
+        <div class="body"><p class="label">Franchise office</p><h3>Phone-first layout</h3><p>A bold, phone-first layout with listings, results and 24/7 appraisal chat.</p></div>
+      </article>
+    </div>
+    <p class="disclaimer">Office concepts are design concepts by Kerb Digital and are not affiliated with or endorsed by any franchise group. Listings and figures shown are examples.</p>
+  </div>
+</section>
+
+<!-- MIGRATION + PROCESS -->
+<section class="move">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Switching, done for you</p>
+      <h2>We move everything across.</h2>
+      <p>Switching is the part agents dread, so we do it. You keep working while we move your site over.</p>
+    </div>
+    <div class="move-grid">
+      <div class="move-item"><p class="num">01</p><h3>Your domain</h3><p>Pointed at your new site with no downtime, and it stays in your name.</p></div>
+      <div class="move-item"><p class="num">02</p><h3>Your content</h3><p>Team profiles, testimonials, suburb pages and news, copied across and tidied up.</p></div>
+      <div class="move-item"><p class="num">03</p><h3>Your listings</h3><p>Current and sold listings brought over, laid out the way vendors read them.</p></div>
+      <div class="move-item"><p class="num">04</p><h3>Your Google basics</h3><p>Page titles, redirects from your old pages and your sitemap, so you keep the traffic you have.</p></div>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="num">1</span><h3>Audit</h3><p>Send us your website. Your written report lands within 24 hours.</p></div>
+      <div class="step"><span class="num">2</span><h3>Plan</h3><p>A short call through the report. You get a launch date in writing. Nothing is built or billed before you say yes.</p></div>
+      <div class="step"><span class="num">3</span><h3>Launch</h3><p>We build and move everything across, you check it on your phone, and it goes live.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICE -->
+<section id="price">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Price</p>
+      <h2>One price. Everything a listing agent needs.</h2>
+    </div>
+    <div class="price-grid">
+      <div class="price-card">
+        <p class="eyebrow" style="color:var(--lime)">Pilot pricing</p>
+        <p class="amount">$80<small> / month</small></p>
+        <p class="zero">$0 upfront · AUD</p>
+        <p>Pilot pricing for our first agencies. No build fee and no surprise invoices.</p>
+        <a class="btn btn-lime" href="#get-audit">Start With A Free Audit</a>
+      </div>
+      <div class="incl">
+        <h3>Included</h3>
+        <ul>
+          <li><span>Website, designed and built for you</span><span class="yes">Included</span></li>
+          <li><span>Hosting, security and backups</span><span class="yes">Included</span></li>
+          <li><span>Moving your site and domain across</span><span class="yes">Included</span></li>
+          <li><span>Small changes within 2 business days</span><span class="yes">Included</span></li>
+        </ul>
+        <h3>Add ons</h3>
+        <ul>
+          <li><span>AI chat that answers 24/7</span><span>Free for pilot agencies</span></li>
+          <li><span>AI SMS follow up</span><span>Free, SMS at cost</span></li>
+          <li><span>Rebound voicemail drops</span><span>Ask us</span></li>
+          <li><span>Local SEO for your suburbs</span><span>Ask us</span></li>
+          <li><span>Google review requests</span><span>Ask us</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AREAS: internal links to new city landing pages (SEO hub) -->
+<section class="cities" id="areas">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Areas we work in</p>
+      <h2>Real estate websites across Australia.</h2>
+      <p>Each city gets its own page, with local examples and suburb SEO, so agents searching in their area find you.</p>
+    </div>
+    <div class="city-grid">
+      <a class="city" href="/real-estate-websites/sydney">Sydney <span>→</span></a>
+      <a class="city" href="/real-estate-websites/melbourne">Melbourne <span>→</span></a>
+      <a class="city" href="/real-estate-websites/brisbane">Brisbane <span>→</span></a>
+      <a class="city" href="/real-estate-websites/sunshine-coast">Sunshine Coast <span>→</span></a>
+      <a class="city" href="/real-estate-websites/gold-coast">Gold Coast <span>→</span></a>
+      <a class="city" href="/real-estate-websites/perth">Perth <span>→</span></a>
+      <a class="city" href="/real-estate-websites/adelaide">Adelaide <span>→</span></a>
+      <a class="city" href="/real-estate-websites/canberra">Canberra <span>→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section>
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Who you deal with</p>
+      <h2>A small team, on purpose.</h2>
+      <p>You always know who to call.</p>
+    </div>
+    <div class="team-grid">
+      <div class="person"><div class="avatar" aria-hidden="true">S</div><div><h3>Shane</h3><p class="role">Founder</p><p>Shane designs and builds every Kerb site and makes every change himself, so the person who built your site is the one looking after it.</p></div></div>
+      <div class="person"><div class="avatar" aria-hidden="true">H</div><div><h3>Hamish</h3><p class="role">Director, Growth &amp; Partnerships</p><p>Hamish works with agencies on growth and partnerships, and is your first call when you are thinking about a new site.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Questions agents ask us</p>
+      <h2>Straight answers.</h2>
+    </div>
+    <div class="faq-list">
+      <details open><summary>Is the audit really free?</summary><p>Yes. No card and no obligation. Your report arrives within 24 hours, with the option to book a short call if you want to talk it through.</p></details>
+      <details><summary>What does a real estate agent website cost?</summary><p>$80 a month with $0 upfront, in Australian dollars, for our pilot agencies. That covers the site, hosting, security, backups and moving you across. AI chat and SMS follow up are free to set up during the pilot, with SMS charged at cost.</p></details>
+      <details><summary>What happens when I need changes?</summary><p>We make all the changes for you. Small changes like text, photos and team updates are done within 2 business days.</p></details>
+      <details><summary>Do I have to switch everything myself?</summary><p>No. We move your domain, content and listings across for you, and set up redirects so you keep the Google traffic you have.</p></details>
+      <details><summary>Who owns the site?</summary><p>You do. Your domain and your site are yours. If you ever move on, we hand them over.</p></details>
+      <details><summary>I am with a franchise group. Can I still use you?</summary><p>Often, yes. Some franchise agreements require the group website, so we check that with you first, before anything is built.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA: second form so the page never ends without a way to enquire -->
+<section class="final">
+  <div class="wrap final-grid">
+    <div>
+      <h2>See how your site stacks up.</h2>
+      <p>Send us your website and get a score, your top three fixes and how you compare with the agencies near you. Within 24 hours, in plain English.</p>
+    </div>
+    <div class="lead-card">
+      <span class="embed-flag">Same CRM form, second placement</span>
+      <form class="demo-form" novalidate>
+        <label class="field"><span>Your website</span><input type="url" name="website" placeholder="youragency.com.au"></label>
+        <label class="field"><span>Mobile or email</span><input type="text" name="contact" placeholder="How should we reach you?"></label>
+        <button class="btn btn-ink" type="submit">Get My Free Audit</button>
+        <p class="form-ok" role="status">Demo only. The CRM embed replaces this form.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><a class="logo" href="#top" style="color:#fff">kerb <span>digital</span></a><p style="margin-top:14px;max-width:280px">Websites for Australian real estate agents, starting with a free audit.</p></div>
+      <div><h4>On this page</h4><ul><li><a href="#audit">The Audit</a></li><li><a href="#work">Our Work</a></li><li><a href="#price">Price</a></li><li><a href="#faq">Questions</a></li></ul></div>
+      <div><h4>Areas</h4><ul><li><a href="/real-estate-websites/sydney">Sydney</a></li><li><a href="/real-estate-websites/melbourne">Melbourne</a></li><li><a href="/real-estate-websites/brisbane">Brisbane</a></li><li><a href="#areas">All areas</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="tel:+61485005120">0485 005 120</a></li><li><a href="mailto:hello@kerbdigital.com.au">hello@kerbdigital.com.au</a></li><li><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></li></ul></div>
+    </div>
+    <div class="foot-base"><span>&copy; 2026 Kerb Digital · Made in Australia</span><span>Landing page concept by Maya · mayakalen.com</span></div>
+  </div>
+</footer>
+
+<div class="mbar" aria-label="Quick actions">
+  <a class="btn btn-ghost" href="tel:+61485005120">Call</a>
+  <a class="btn btn-lime" href="#get-audit">Free Audit</a>
+</div>
+
+<button class="notes-btn" type="button" aria-expanded="false" aria-controls="notes">Why it's built this way</button>
+<aside class="notes" id="notes" aria-label="Concept notes">
+  <span class="eyebrow">Concept notes · Maya</span>
+  <h3>What changed and why</h3>
+  <ol>
+    <li><b>Keyword in the H1.</b> The current H1 is "Your Website Is Your First Appraisal", which doesn't contain "real estate". The brand line stays as the eyebrow, and the H1 now leads with "Real estate agent websites".</li>
+    <li><b>Form on the first screen.</b> The CRM embed sits in the hero, with a second placement at the end, so the page never ends without a way to enquire.</li>
+    <li><b>A path for agents without a site.</b> The current form needs a website URL. The "I need a new one" tab captures new agents and agency launches too.</li>
+    <li><b>Phone and mobile capture.</b> Agents live on their phones, so the form asks for a mobile, and a sticky Call / Free Audit bar shows on small screens.</li>
+    <li><b>City pages as an SEO hub.</b> The sitemap currently lists 3 URLs (home, privacy, terms). Linking to city landing pages gives Google more to rank for "real estate websites Sydney" and similar searches, and shows off the Local SEO add on.</li>
+    <li><b>Richer schema.</b> ProfessionalService with an AUD Offer, plus FAQPage, kept in line with the visible content.</li>
+    <li><b>Light build.</b> One HTML file, no framework, system-font fallback and no layout shift from images.</li>
+  </ol>
+</aside>
+
+<script>
+(function(){
+  // Tabs: show or hide the website field
+  document.querySelectorAll('.tabs').forEach(function(tabs){
+    var card = tabs.closest('.lead-card');
+    tabs.addEventListener('click', function(e){
+      var b = e.target.closest('button'); if(!b) return;
+      tabs.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-selected', x===b ? 'true' : 'false'); });
+      var site = b.dataset.mode === 'site';
+      card.querySelectorAll('.site-only').forEach(function(f){ f.style.display = site ? '' : 'none'; });
+      card.querySelector('h2').textContent = site ? 'See how your site stacks up.' : 'Plan your first agency website.';
+      card.querySelector('.demo-form button[type=submit]').textContent = site ? 'Get My Free Audit' : 'Book A Quick Call';
+    });
+  });
+  // Demo forms: no data is sent anywhere
+  document.querySelectorAll('.demo-form').forEach(function(f){
+    f.addEventListener('submit', function(e){ e.preventDefault(); f.querySelector('.form-ok').style.display='block'; });
+  });
+  // Concept notes panel
+  var btn = document.querySelector('.notes-btn'), panel = document.getElementById('notes');
+  btn.addEventListener('click', function(){
+    var open = panel.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+    btn.textContent = open ? 'Close notes' : "Why it's built this way";
+  });
+})();
+</script>
+</body>
+</html>
